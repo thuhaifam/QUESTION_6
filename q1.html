@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="q1.css">
+</head>
+<body>
+
+    <h1>Currency Converter</h1>
+
+    <input type="number" id="amount" placeholder="Enter Amount">
+
+    <input type="text" id="base" placeholder="Base Currency (USD)">
+
+    <input type="text" id="target" placeholder="Target Currency (TZS)">
+
+    <button id="convertBtn">Convert</button>
+
+    <p id="result"></p>
+    <p id="date"></p>
+
+    <hr>
+
+    <h2>Exchange Rates Table</h2>
+
+    <input type="text" id="tableBase" placeholder="Base Currency">
+
+    <button id="loadRates">Load Rates</button>
+
+    <table id="ratesTable">
+        <thead>
+            <tr>
+                <th>Currency</th>
+                <th>Rate</th>
+            </tr>
+        </thead>
+
+        <tbody></tbody>
+    </table>
+
+    <script src="q1.js"></script>
+
+</body>
+</html>
